@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1066732532991",
+    "project_id": "new-app-ce293",
+    "storage_bucket": "new-app-ce293.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1066732532991:android:9919203e1b3853111ec8ca",
+        "android_client_info": {
+          "package_name": "com.example.beni_suif_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBehYp3CRRAj5GYADhtdB2AWvmEHjNg6Ig"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
